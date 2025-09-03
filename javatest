@@ -1,0 +1,49 @@
+package oops.test1;
+
+abstract class Quickride {
+    float price;
+    String Id;
+}
+    class info extends Quickride {
+        void printprice() {
+            System.out.println(price);
+
+        }
+    }
+
+    class info2 extends Quickride {
+        void printid() {
+            System.out.println(Id);
+            System.out.println("Cancel");
+
+            }
+
+        }
+
+
+public class test {
+    public static void main(String[] args) {
+        Quickride cab=new Quickride();
+        Quickride train=new Quickride();
+        Quickride Bus=new Quickride();
+
+        cab.price=500;
+        cab.Id="ID CAB101";
+        System.out.println(cab.price);
+        System.out.println(cab.Id);
+
+        train.price=1200;
+        train.Id= "TRN 202";
+
+        System.out.println(train.price);
+        System.out.println(train.Id);
+
+        Bus.price=200;
+        Bus.Id="BUS 303";
+
+        System.out.println(Bus.price);
+        System.out.println(Bus.Id);
+
+
+    }
+}
